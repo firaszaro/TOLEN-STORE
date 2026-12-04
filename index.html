@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Toleen Store | تولين ستور</title>
+<meta name="description" content="Toleen Store لمستحضرات التجميل والمكياج والعناية ومنتجات إدارة الوزن">
+<style>
+:root {
+  --green: #173d32;
+  --gold: #c7a66b;
+  --cream: #fcfaf6;
+}
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  font-family: Tahoma, Arial, sans-serif;
+  background: var(--cream);
+  color: #27352e;
+  line-height: 1.8;
+}
+.top {
+  background: var(--green);
+  color: white;
+  text-align: center;
+  padding: 8px;
+  font-size: 13px;
+}
+header {
+  max-width: 1120px;
+  margin: auto;
+  padding: 20px 24px;
+}
+.logo {
+  font-size: 25px;
+  font-weight: 900;
+  color: var(--green);
+}
+.logo span {
+  color: var(--gold);
+}
+.hero {
+  max-width: 1120px;
+  margin: 10px auto 58px;
+  padding: 0 24px;
+}
+.hero-card {
+  background: linear-gradient(120deg,#e7f0e9,#f7f0e3);
+  border-radius: 28px;
+  min-height: 390px;
+  display: grid;
+  grid-template-columns: 1.1fr .9fr;
+  align-items: center;
+  padding: 48px;
+}
+.tag {
+  font-size: 13px;
+  color: #8b7043;
+  font-weight: bold;
+  letter-spacing: 1.5px;
+}
+h1 {
+  font-size: clamp(34px,5vw,54px);
+  line-height: 1.28;
+  color: var(--green);
+  margin: 12px 0;
+}
+.intro {
+  max-width: 500px;
+  color: #5d6c63;
+  margin-bottom: 25px;
+}
+.btn {
+  display: inline-block;
+  background: var(--green);
+  color: white;
+  text-decoration: none;
+  border-radius: 30px;
+  padding: 12px 23px;
+  font-weight: bold;
+  transition: .2s;
+}
+.btn:hover {
+  background: #245744;
+  transform: translateY(-2px);
+}
+.art {
+  height: 290px;
+  display: grid;
+  place-items: center;
+  position: relative;
+}
+.orb {
+  width: 245px;
+  height: 245px;
+  border-radius: 50%;
+  background: #d7e5da;
+  display: grid;
+  place-items: center;
+  position: relative;
+}
+.bottle {
+  width: 85px;
+  height: 145px;
+  border-radius: 17px 17px 24px 24px;
+  background: #fffdf8;
+  border: 1px solid #e6dfd0;
+  box-shadow: 0 18px 30px #173d3225;
+  display: grid;
+  place-items: center;
+  color: var(--green);
+  font-weight: 900;
+  font-size: 18px;
+  transform: rotate(-7deg);
+  position: relative;
+}
+.bottle:before {
+  content: "";
+  position: absolute;
+  top: -19px;
+  width: 35px;
+  height: 22px;
+  border-radius: 6px 6px 0 0;
+  background: var(--gold);
+}
+.compact {
+  position: absolute;
+  width: 86px;
+  height: 112px;
+  border-radius: 10px;
+  background: #d8c3a5;
+  right: 15px;
+  bottom: 30px;
+  transform: rotate(9deg);
+  box-shadow: 0 12px 22px #173d3222;
+  display: grid;
+  place-items: center;
+  color: white;
+  font-size: 12px;
+  font-weight: bold;
+}
+.star {
+  position: absolute;
+  color: var(--gold);
+  font-size: 28px;
+}
+.star.a {
+  top: 12px;
+  right: 28px;
+}
+.star.b {
+  bottom: 12px;
+  left: 25px;
+}
+.wa {
+  position: fixed;
+  left: 18px;
+  bottom: 18px;
+  z-index: 10;
+  background: #20b965;
+  color: white;
+  text-decoration: none;
+  border-radius: 40px;
+  padding: 11px 18px;
+  font-weight: bold;
+  box-shadow: 0 8px 24px #0002;
+}
+@media(max-width:720px) {
+  .hero {
+    padding: 0 14px;
+  }
+  .hero-card {
+    grid-template-columns: 1fr;
+    padding: 30px 22px 15px;
+    text-align: center;
+  }
+  .intro {
+    margin: 0 auto 22px;
+  }
+  .art {
+    height: 225px;
+  }
+  .orb {
+    width: 190px;
+    height: 190px;
+  }
+  .bottle {
+    transform: scale(.8) rotate(-7deg);
+  }
+  .compact {
+    right: 8px;
+    bottom: 18px;
+    transform: scale(.8) rotate(9deg);
+  }
+}
+</style>
+<!-- TikTok Pixel Code Start -->
+<script>
+!function (w, d, t) {
+  w.TiktokAnalyticsObject=t;var ttq=w[t]=w[t]||[];ttq.methods=["page","track","identify","instances","debug","on","off","once","ready","alias","group","enableCookie","disableCookie","holdConsent","revokeConsent","grantConsent"],ttq.setAndDefer=function(t,e){t[e]=function(){t.push([e].concat(Array.prototype.slice.call(arguments,0)))}};for(var i=0;i<ttq.methods.length;i++)ttq.setAndDefer(ttq,ttq.methods[i]);ttq.instance=function(t){for(
+var e=ttq._i[t]||[],n=0;n<ttq.methods.length;n++)ttq.setAndDefer(e,ttq.methods[n]);return e},ttq.load=function(e,n){var r="https://analytics.tiktok.com/i18n/pixel/events.js",o=n&&n.partner;ttq._i=ttq._i||{},ttq._i[e]=[],ttq._i[e]._u=r,ttq._t=ttq._t||{},ttq._t[e]=+new Date,ttq._o=ttq._o||{},ttq._o[e]=n||{};n=document.createElement("script")
+;n.type="text/javascript",n.async=!0,n.src=r+"?sdkid="+e+"&lib="+t;e=document.getElementsByTagName("script")[0];e.parentNode.insertBefore(n,e)};
+  ttq.load('DC9IO3JC77UF4ENNDJRG');
+  ttq.page();
+}(window, document, 'ttq');
+</script>
+<!-- TikTok Pixel Code End -->
+</head>
+<body>
+<div class="top">
+  Toleen Store — جمالك وعنايتك بلمسة مميزة ✨
+</div>
+<header>
+  <div class="logo">
+    TOLEEN <span>STORE</span>
+  </div>
+</header>
+<main class="hero">
+  <section class="hero-card">
+    <div>
+      <div class="tag">
+        BEAUTY • MAKEUP • CARE
+      </div>
+      <h1>
+        جمالك يبدأ<br>
+        من اختيارك
+      </h1>
+      <p class="intro">
+        مرحباً بكِ في Toleen Store، وجهتكِ
+        لمستحضرات التجميل والمكياج ومنتجات
+        العناية، بالإضافة إلى منتجات إدارة الوزن.
+      </p>
+      <a class="btn whatsapp-link"
+         href="https://wa.me/972539952930?text=%D8%A7%D9%87%D9%84%D8%A7%20%D9%88%D8%B3%D9%87%D9%84%D8%A7%20%D8%A8%D9%83%20%D9%83%D9%8A%D9%81%20%D9%8A%D9%85%D9%83%D9%86%D9%86%D8%A7%20%D9%85%D8%B3%D8%A7%D8%B9%D8%AF%D8%AA%D9%83"
+         target="_blank"
+         rel="noopener noreferrer"
+         onclick="if(window.ttq){window.ttq.track('InitiateCheckout',{value:1,currency:'ILS',content_type:'product',contents:[{content_id:'shagaf-whatsapp',content_type:'product',quantity:1}]});window.ttq.track('Contact');}">
+        تسوّقي الآن عبر واتساب
+      </a>
+    </div>
+    <div class="art">
+      <span class="star a">✦</span>
+      <span class="star b">✧</span>
+      <div class="orb">
+        <div class="bottle">TOLEEN</div>
+        <div class="compact">BEAUTY</div>
+      </div>
+    </div>
+  </section>
+</main>
+<a class="wa whatsapp-link"
+   href="https://wa.me/972539952930?text=%D8%A7%D9%87%D9%84%D8%A7%20%D9%88%D8%B3%D9%87%D9%84%D8%A7%20%D8%A8%D9%83%20%D9%83%D9%8A%D9%81%20%D9%8A%D9%85%D9%83%D9%86%D9%86%D8%A7%20%D9%85%D8%B3%D8%A7%D8%B9%D8%AF%D8%AA%D9%83"
+   target="_blank"
+   rel="noopener noreferrer"
+   onclick="if(window.ttq){window.ttq.track('InitiateCheckout',{value:1,currency:'ILS',content_type:'product',contents:[{content_id:'shagaf-whatsapp',content_type:'product',quantity:1}]});window.ttq.track('Contact');}">
+  ● واتساب
+</a>
+</body>
+</html>
